@@ -1,5 +1,235 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="a1eb3272-6ba1-497a-8151-fa56f9d0f7a2" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_/Users/AmeerShaik/IdeaProjects/Rest-BDD-APIFramwork" value="3NMQo3yzQkcawtH9SG35lSvgsUe" />
+    </persistenceIdMap>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.1880954364751122" />
+      <entry key="MS500" value="2.8333726342754213" />
+      <entry key="S2" value="4.813731462550157" />
+      <entry key="S5" value="5.882450111190502" />
+      <entry key="S10" value="6.387078928746879" />
+      <entry key="S30" value="6.982233058816482" />
+      <entry key="S60" value="8.581738290168122" />
+      <entry key="M2" value="12.214449379050592" />
+      <entry key="M5" value="19.764734470362594" />
+      <entry key="M10" value="28.55761957327454" />
+      <entry key="M15" value="34.1022691961859" />
+      <entry key="M30" value="42.53560084694796" />
+      <entry key="H1" value="54.59967010442042" />
+      <entry key="H2" value="82.0533993057028" />
+      <entry key="H4" value="118.95621167286265" />
+      <entry key="D1" value="178.86743160085302" />
+      <entry key="W1" value="193.41945070749" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="7.375612123039838E-198" />
+      <entry key="S5" value="1.4031988748750555E-79" />
+      <entry key="S10" value="3.745929624105414E-40" />
+      <entry key="S30" value="7.208637796791041E-14" />
+      <entry key="S60" value="2.6848906489447636E-7" />
+      <entry key="M2" value="5.181593045526405E-4" />
+      <entry key="M5" value="0.04850486726496873" />
+      <entry key="M10" value="0.22023835867271438" />
+      <entry key="M15" value="0.3647527461058602" />
+      <entry key="M30" value="0.6284153758721104" />
+      <entry key="H1" value="1.2918299504203499" />
+      <entry key="H2" value="3.2559448041984234" />
+      <entry key="H4" value="6.046858619516576" />
+      <entry key="D1" value="10.668701249079234" />
+      <entry key="W1" value="11.79928849314338" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.147850290568906" />
+      <entry key="MS500" value="2.8149801119127873" />
+      <entry key="S2" value="4.805955964830393" />
+      <entry key="S5" value="5.87862846005364" />
+      <entry key="S10" value="6.3849962270688785" />
+      <entry key="S30" value="6.979457639794569" />
+      <entry key="S60" value="8.573462262720062" />
+      <entry key="M2" value="12.203609755260567" />
+      <entry key="M5" value="19.804463430920524" />
+      <entry key="M10" value="28.771973086163374" />
+      <entry key="M15" value="34.462574031041356" />
+      <entry key="M30" value="43.16140677561648" />
+      <entry key="H1" value="55.889777249281444" />
+      <entry key="H2" value="85.30788248534508" />
+      <entry key="H4" value="125.0019178593286" />
+      <entry key="D1" value="189.53582528597164" />
+      <entry key="W1" value="205.2186912423184" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3NMOrJmQ1gguajNYVfz7aPCG9C4" />
-  <component name="PropertiesComponent">{}</component>
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectSessionTemplates">
+    <option name="panelTemplate">
+      <template>
+        <option name="fusionEnabled" value="true" />
+        <option name="fusionTierId" value="balance" />
+        <option name="modeId" value="Agent" />
+        <option name="model">
+          <model>
+            <option name="modelType" value="builtin_id" />
+            <option name="modelValue" value="fusion" />
+          </model>
+        </option>
+        <option name="targetType" value="BACKGROUND" />
+        <option name="worktreeMode" value="WORKSPACE" />
+      </template>
+    </option>
+    <option name="version" value="1" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Cucumber Java.Feature: placeValidations.executor": "Run",
+    "Cucumber Java.Scenario: Verify if Delete Place functionality is working.executor": "Run",
+    "Cucumber Java.Scenario: Verify if Place is being Succesfully added using AddPlaceAPI.executor": "Run",
+    "Cucumber Java.Scenario: Verify if place is being successfully added using addPlaceAPI.executor": "Run",
+    "JUnit.TestRunner (1).executor": "Run",
+    "JUnit.TestRunner.executor": "Run",
+    "Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "copilot.chat.legacySessionMetadata.migrated": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "reference.settings.project.maven.repository.indices"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/src/test/features" />
+      <recent name="$PROJECT_DIR$/src" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Cucumber Java.Feature: placeValidations">
+    <configuration name="Feature: placeValidations" type="CucumberJavaRunConfigurationType" factoryName="Cucumber java" temporary="true" nameIsGenerated="true">
+      <option name="CUCUMBER_CORE_VERSION" value="7" />
+      <option name="FILE_PATH" value="$PROJECT_DIR$/src/test/java/features/placeValidations.feature" />
+      <option name="MAIN_CLASS_NAME" value="io.cucumber.core.cli.Main" />
+      <module name="Rest-BDD-APIFramwork" />
+      <option name="PROGRAM_PARAMETERS" value=" --plugin teamcity" />
+      <option name="SUGGESTED_NAME" value="Feature: placeValidations" />
+      <option name="WORKING_DIRECTORY" value="$MODULE_WORKING_DIR$" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="io.cucumber.core.cli.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Scenario: Verify if Delete Place functionality is working" type="CucumberJavaRunConfigurationType" factoryName="Cucumber java" temporary="true" nameIsGenerated="true">
+      <option name="CUCUMBER_CORE_VERSION" value="7" />
+      <option name="FILE_PATH" value="$PROJECT_DIR$/src/test/java/features/placeValidations.feature" />
+      <option name="MAIN_CLASS_NAME" value="io.cucumber.core.cli.Main" />
+      <module name="Rest-BDD-APIFramwork" />
+      <option name="NAME_FILTER" value="^Verify if Delete Place functionality is working$" />
+      <option name="PROGRAM_PARAMETERS" value=" --plugin teamcity --name &quot;^Verify if Delete Place functionality is working$&quot;" />
+      <option name="SUGGESTED_NAME" value="Scenario: Verify if Delete Place functionality is working" />
+      <option name="WORKING_DIRECTORY" value="$MODULE_WORKING_DIR$" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="io.cucumber.core.cli.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Scenario: Verify if Place is being Succesfully added using AddPlaceAPI" type="CucumberJavaRunConfigurationType" factoryName="Cucumber java" temporary="true" nameIsGenerated="true">
+      <option name="CUCUMBER_CORE_VERSION" value="7" />
+      <option name="FILE_PATH" value="$PROJECT_DIR$/src/test/java/features/placeValidations.feature" />
+      <option name="MAIN_CLASS_NAME" value="io.cucumber.core.cli.Main" />
+      <module name="Rest-BDD-APIFramwork" />
+      <option name="NAME_FILTER" value="^Verify if Place is being Succesfully added using AddPlaceAPI$" />
+      <option name="PROGRAM_PARAMETERS" value=" --plugin teamcity --name &quot;^Verify if Place is being Succesfully added using AddPlaceAPI$&quot;" />
+      <option name="SUGGESTED_NAME" value="Scenario: Verify if Place is being Succesfully added using AddPlaceAPI" />
+      <option name="WORKING_DIRECTORY" value="$MODULE_WORKING_DIR$" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="io.cucumber.core.cli.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Cucumber Java.Feature: placeValidations" />
+        <item itemvalue="Cucumber Java.Scenario: Verify if Place is being Succesfully added using AddPlaceAPI" />
+        <item itemvalue="Cucumber Java.Scenario: Verify if Delete Place functionality is working" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="a1eb3272-6ba1-497a-8151-fa56f9d0f7a2" name="Changes" comment="" />
+      <created>1797053666819</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797053666819</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
 </project>
